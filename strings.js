@@ -116,3 +116,6 @@ function isPalindrome(word) {
 
 isPalindrome("ceire");
 isPalindrome("madam");
+
+
+console.log("Hi Git")
