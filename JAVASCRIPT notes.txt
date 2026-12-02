@@ -1,0 +1,71 @@
+JAVASCRIPT
+
+Three ways to add javascript to a page 
+inline 
+internal 
+external
+
+they are three main variables used in javascript and they are var, let, and const
+
+assignment is assigning a new value to an already existing variable name
+
+there are two ways to declare variable and they are camel casing and snakecase
+the camel casing: firstNameAndLastName
+snake casing: first_name_and_last_name
+and the symbols accepted are $ and _
+
+Date types
+there are two examples of data types primitive and non primitive data types
+
+primitive data types store raw data like string, Boolean, number, undefined, null 
+non primitive data types are array, objects
+methods are inbuilt functions used to manipulate data types
+
+you have three ways to write your strings which are 
+""- double quotes
+''- single quotes
+ -string literals/black tides
+
+string literals will allow you to embede javascript expressions inside a string
+
+
+
+
+
+
+ARRAY
+An array is a non primitive data type that is able to store multiple data types as values and even array it self.
+Unshift does the same thing that push does but happens at the beginning of an array while shift removes from the beginning of an array
+
+
+
+OPERATORS
+Arithemetic operators: -, +, /, %, 
+comparison operators: >, <, >=, <=, =, ==, ===, !==
+logical operators: &&, ||, !
+Assignment operator: +=, -=, ><=, %=, /=, =
+
+functions are blocks of reusable codes that are used to carry out a particular task therefore every function created has a use or a task its carrying out
+
+Parameters are excepted values while args are the values assigned to the parameters 
+
+Loops is a repetitive block of code that runs over time due to a given time.
+
+for loop runs a block of code by the number of times set.
+
+in the for loop we have the initialization, condition and increment.
+
+while loop: as the condition is true the condition will keep running as long as the condition is met.
+
+DOM(Document Object Model) is a programming interface that allows you to manipulate html.
+
+Events are side effects that happens in the website meaning something that happens out of the ordinary.
+
+ael(event, action to happen)
+
+Assignment;
+do a form and style it with css
+name
+email
+number
+password
