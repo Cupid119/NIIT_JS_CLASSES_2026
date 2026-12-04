@@ -127,4 +127,13 @@ console.log(cheap)
 console.log(available)
 console.log(results)
 
+// Find and findIndex: locating products in the array
+// find() returns the first product that matches the condition (or undefined).
+const foundProduct = products.find(p => p.name === "Garri")
+console.log("Product found:", foundProduct)
+
+// findIndex() returns the index of the first matching product (or -1 if not found).
+const productIndex = products.findIndex(p => p.name === "Garri")
+console.log("Index of Garri:", productIndex)
+
 console.log("Hi Git")
