@@ -119,21 +119,58 @@ products.forEach(p => {
 // })
 // console.log(populatedCities)
 
-const cheap = products.filter(p=> p.price < 10000);
-const available = products.filter(p=> p.inStock);
-const results = products.filter(p=> p.name.toLowerCase().includes(p.name.toLowerCase()))
+// const cheap = products.filter(p=> p.price < 10000);
+// const available = products.filter(p=> p.inStock);
+// const results = products.filter(p=> p.name.toLowerCase().includes(p.name.toLowerCase()))
 
-console.log(cheap)
-console.log(available)
-console.log(results)
+// console.log(cheap)
+// console.log(available)
+// console.log(results)
 
-// Find and findIndex: locating products in the array
-// find() returns the first product that matches the condition (or undefined).
-const foundProduct = products.find(p => p.name === "Garri")
-console.log("Product found:", foundProduct)
+// // Find and findIndex: locating products in the array
+// // find() returns the first product that matches the condition (or undefined).
+// const foundProduct = products.find(p => p.name === "Garri")
+// console.log("Product found:", foundProduct)
 
-// findIndex() returns the index of the first matching product (or -1 if not found).
-const productIndex = products.findIndex(p => p.name === "Garri")
-console.log("Index of Garri:", productIndex)
+// // findIndex() returns the index of the first matching product (or -1 if not found).
+// const productIndex = products.findIndex(p => p.name === "Garri")
+// console.log("Index of Garri:", productIndex)
 
-console.log("Hi Git")
+// console.log("Hi Git")
+
+// Some method
+const someProducts = products.some(p => !p.inStock)
+console.log(someProducts)
+
+// every method
+const everyProducts = products.every(p => p.price > 0)
+console.log(everyProducts)
+
+// reduce method
+const total =  products.reduce (
+    (sum, p) => sum + p.price,
+    0
+);
+console.log(total)
+
+// sort method
+[10, 9, 1].sort()
+[10, 9, 1].sort((a, b) => a - b)
+[10, 9, 1].sort((a, b) => b - a)
+const byPrice = [...products].sort((a, b) => a.price - b.price);
+["Yam", "Beans", "Rice"].sort()
+
+
+// chaining methods together
+const inStockNames = products
+    .filter(p => p.inStock)
+    .map(p => p.name)
+    .join(", ");
+
+const inStockTotal = products
+    .filter((p) => p.inStock)
+    .reduce((sum, p) => sum + p.price, 0);
+
+console.log("inStockNames" + inStockNames);
+console.log("inStockTotal" + inStockTotal);
+
